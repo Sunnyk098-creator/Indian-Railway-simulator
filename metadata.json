@@ -1,0 +1,6 @@
+{
+  "name": "Indian Railway Engineer Simulator",
+  "description": "Immersive 3D Indian Railway station environment and first-person engineer simulator built with Three.js for mobile landscape and desktop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
